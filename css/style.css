@@ -1,0 +1,88 @@
+/* css/style.css */
+/* Estilo corporativo: paleta azul, tipografía limpia */
+:root {
+  --brand-1: #0a5fb4;
+  --brand-2: #0f71d6;
+  --muted: #6c757d;
+  --surface: #ffffff;
+  --bg: #f4f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  background: var(--bg);
+  color: #213547;
+  font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Brand bar */
+.brand-bar {
+  background: linear-gradient(90deg, var(--brand-1), var(--brand-2));
+  color: #fff;
+  padding: 14px 0;
+  box-shadow: 0 2px 8px rgba(10, 95, 180, 0.12);
+}
+.logo {
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #ffffff, #fbfdff);
+}
+
+/* Command box */
+.cmd-box {
+  background: #0b1530;
+  color: #e6f0ff;
+  padding: 12px;
+  border-radius: 8px;
+  font-family: "Courier New", monospace;
+  font-size: 0.95rem;
+  word-break: break-all;
+  min-width: 0;
+}
+
+/* Buttons */
+.btn-outline-light.copy-btn {
+  background: #ffffff10;
+  color: #fff;
+}
+
+/* Small tweaks */
+.feature-title {
+  font-weight: 600;
+}
+.action-field input.form-control,
+.action-field select.form-select {
+  border-radius: 6px;
+}
+
+/* Carousel image style */
+.carousel .carousel-item img {
+  height: 300px;
+  object-fit: cover;
+}
+
+/* Modal images */
+.modal-body img {
+  max-height: 260px;
+  object-fit: cover;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+  .carousel .carousel-item img {
+    height: 200px;
+  }
+  .brand-bar .container {
+    padding: 0 12px;
+  }
+}
